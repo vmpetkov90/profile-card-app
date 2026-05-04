@@ -12,9 +12,7 @@ A responsive React application that displays a collection of profile cards and a
 
 ## 🌐 Live Demo
 
-🔗 **https://your-vercel-project-url.vercel.app**
-
-(Replace with your actual Vercel deployment link.)
+🔗 https://profile-card-app-ten.vercel.app/
 
 ---
 
@@ -69,23 +67,25 @@ A responsive React application that displays a collection of profile cards and a
 ## 🛠️ Technologies Used
 
 - **JavaScript (ES6+)**
-- **React** — Component‑based UI
-- **Vite** — Fast dev server + build tool
-- **Tailwind CSS** — Utility‑first styling
-- **Vercel** — Deployment
+- **React**
+- **Vite**
+- **Tailwind CSS**
+- **Vercel**
 
 ---
 
 ## 📸 Screenshots
 
-### 🖼️ Card Layout  
-_Add a screenshot here_
+### 🖼️ Cards Layout  
+<img width="100%" alt="Screenshot 2026-05-05 002242" src="https://github.com/user-attachments/assets/60acf4e0-6310-43de-8484-35e394d57462" />
+
 
 ### 🖼️ Add‑Card Form  
-_Add a screenshot here_
+<img width="100%" alt="Screenshot 2026-05-05 002251" src="https://github.com/user-attachments/assets/787f8e86-38b2-4087-8b84-e5002ed22f30" />
 
 ---
 
 ## 📜 License
 
-This project is for learning and testing purposes. 
+- This project was developed as part of an ongoing effort to sharpen my skills and explore modern frontend workflows.
+- It is open‑source and freely accessible for anyone interested in learning from it or extending its functionality.
