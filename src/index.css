@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body{
+  background-image: url('./assets/body-bg.jpg');
+}
+
+header{
+  background-image: url('./assets/header-bg.jpg');
+}
